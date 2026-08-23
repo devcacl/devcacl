@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=220&section=header&text=Camilo%20Andrés%20Coronado%20León&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20%7C%20Automation&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=200&section=header&text=Camilo%20Andres%20Coronado%20Leon&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
+**Full-Stack Developer | AI & ML | Automation**
 
 <a href="https://linkedin.com/in/camilocoronadoleon">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -172,6 +174,7 @@ Flutter application with 15+ learning modules for beginner programmers, built on
 ## Education
 
 **Universidad Santo Tomás** — Systems Engineering (in progress), Tunja, Colombia
+
 **IFSULDEMINAS** — International academic exchange in Machine Learning, Computer Vision, and IoT, Brazil (2025)
 
 ## Certifications
