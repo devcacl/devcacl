@@ -122,37 +122,37 @@ Systems Engineering student building robust full-stack software and combining it
 
 ## Featured Projects
 
-### Sun Drive EMS — Enterprise Management System
+### [Sun Drive EMS — Enterprise Management System](https://github.com/devcacl/sun-drive-ems)
 Full-stack system for inventory and sales management of premium mobility and solar energy solutions, with multi-role modules and a real-time operations dashboard.
 
 <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 
-### Latam Comparte Argentina — Enterprise Web Platform
+### [Latam Comparte Argentina — Enterprise Web Platform](https://github.com/devcacl/latam-comparte-argentina-platform)
 Web platform for a Latin American foundation, with an admin panel and REST APIs for managing contact requests, testimonials, and news.
 
 <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot%204-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 
-### Colombia Comparte — Stochastic Simulation of User Flow
+### [Colombia Comparte — Stochastic Simulation of User Flow](https://github.com/devcacl/colombia-comparte-sim)
 30-state Markov Chain model analyzing the entrepreneur registration flow, with an interactive dashboard and exportable results.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 
-### Brazil vs. Germany 2014 Match Simulator — PyQt6 + Monte Carlo
+### [Brazil vs. Germany 2014 Match Simulator — PyQt6 + Monte Carlo](https://github.com/devcacl/brazil-germany-2014-match-simulator)
 Statistical simulation of the historic match based on 41 real events, with probability distribution fitting and up to 50,000 Monte Carlo replicas visualized in real time.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white" /> <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" />
 
-### License Plate Recognition — Access Control System
+### [License Plate Recognition — Access Control System](https://github.com/devcacl/smart-parking-surveillance)
 Computer vision application for automatic vehicle identification, reaching 89% recognition accuracy, with access logging and audit reports.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
 
-### AI-Based Diabetes Diagnosis System
+### [AI-Based Diabetes Diagnosis System](https://github.com/devcacl/diabetesPrediction-ml)
 Classification model reaching 87% accuracy on a clinical dataset, integrated into a full-stack clinical decision-support application.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
 
-### Reactive & Predictive Environmental Monitoring System
+### [Reactive & Predictive Environmental Monitoring System](https://github.com/devcacl/dashboard-esp8266-dht22Sensor)
 IoT solution with ESP8266/DHT22 sensors and a linear regression predictive model reaching 92% accuracy, integrated with a real-time dashboard.
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
