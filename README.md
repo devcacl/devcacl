@@ -125,7 +125,7 @@ Systems Engineering student building robust full-stack software and combining it
 ### [Sun Drive EMS — Enterprise Management System](https://github.com/devcacl/sun-drive-ems)
 Full-stack system for inventory and sales management of premium mobility and solar energy solutions, with multi-role modules and a real-time operations dashboard.
 
-<img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 
 ### [Latam Comparte Argentina — Enterprise Web Platform](https://github.com/devcacl/latam-comparte-argentina-platform)
 Web platform for a Latin American foundation, with an admin panel and REST APIs for managing contact requests, testimonials, and news.
@@ -150,12 +150,12 @@ Computer vision application for automatic vehicle identification, reaching 89% r
 ### [AI-Based Diabetes Diagnosis System](https://github.com/devcacl/diabetesPrediction-ml)
 Classification model reaching 87% accuracy on a clinical dataset, integrated into a full-stack clinical decision-support application.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
 
 ### [Reactive & Predictive Environmental Monitoring System](https://github.com/devcacl/dashboard-esp8266-dht22Sensor)
 IoT solution with ESP8266/DHT22 sensors and a linear regression predictive model reaching 92% accuracy, integrated with a real-time dashboard.
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
 
 ### Chatbot with RAG & n8n
 Telegram assistant for HR queries, grounding responses in an internal knowledge base through Retrieval-Augmented Generation, with the full workflow automated end to end.
